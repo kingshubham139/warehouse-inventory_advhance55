@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-   base: '/warehouse-pro/',
+   base: '/warehouse-inventory_advhance55/',
   build: {
     rollupOptions: {
       output: {
